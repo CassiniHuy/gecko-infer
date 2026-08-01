@@ -1,0 +1,10 @@
+{
+  "task": "cifar10",
+  "x_prior": "results/cifar10/resnetv2_50_fastfood_project_relu_approx_mlp_104000_10_softmax_10-2025-00-00_00-00-00/x_prior/",
+  "latent_model": "results/cifar10/resnetv2_50_fastfood_project_relu_approx_mlp_104000_10_softmax_10-2025-00-00_00-00-00/latent_model/",
+  "save_dir": "results/client-infer",
+  "test_num": 16,
+  "rand_seed": 2025,
+  "batch_size": 16,
+  "cpu": true
+}

@@ -1,0 +1,16 @@
+# config.yaml
+CALTECH_MODEL:
+  path: "serve/resources/caltech101"
+  classes: 102
+
+PETS_MODEL:
+  path: "serve/resources/pets37"
+  classes: 37
+
+PN_MODEL:
+  path: "serve/resources/pn"
+  classes: 2
+
+CIRCUIT_DEPTH: 5
+
+HTTP_PORT: 9898
